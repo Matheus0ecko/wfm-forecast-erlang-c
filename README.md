@@ -2,7 +2,7 @@
 
 Previsão de ligações por **dia da semana × intervalo de 30 min** e cálculo dos agentes necessários para o nível de serviço **80/20**, com backtest sobre **dados reais** de um call center bancário (1999, 417 mil ligações oferecidas). O resultado é confrontado com o que a operação de fato escalou e o SLA que ela realmente entregou.
 
-Os dados vêm da camada gold do [wfm-databricks-pipeline](../wfm-databricks-pipeline), em `data/demanda_intervalo.csv`. A fonte é o Technion SEE Lab, *Anonymous Bank*.
+Os dados vêm da camada gold do [wfm-databricks-pipeline](https://github.com/Matheus0ecko/wfm-databricks-pipeline), em `data/demanda_intervalo.csv`. A fonte é o Technion SEE Lab, *Anonymous Bank*.
 
 ## Resultado (backtest das últimas 8 semanas: 06/11 a 31/12/1999)
 
@@ -24,7 +24,7 @@ Os dados vêm da camada gold do [wfm-databricks-pipeline](../wfm-databricks-pipe
 **Leitura:**
 - O SLA real acompanha de forma clara o gap de dimensionamento. Errar a escala custa nível de serviço.
 - No período houve **818 h-agente acima do necessário** (≈ R$ 26 mil, a R$ 32/h) e **578 h-agente faltando**. O problema não é só ter pouca gente: é ter **gente no horário errado**.
-- Mesmo "alinhado", o SLA real ficou em 52%, abaixo dos 80%. O motivo: "agentes ativos" (quem atendeu ao menos uma ligação no intervalo) superestima quem está de fato disponível. O [wfm-simulacao-filas](../wfm-simulacao-filas) calibra esse fator.
+- Mesmo "alinhado", o SLA real ficou em 52%, abaixo dos 80%. O motivo: "agentes ativos" (quem atendeu ao menos uma ligação no intervalo) superestima quem está de fato disponível. O [wfm-simulacao-filas](https://github.com/Matheus0ecko/wfm-simulacao-filas) calibra esse fator.
 
 ## Como funciona
 
